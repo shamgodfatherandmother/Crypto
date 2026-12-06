@@ -77,5 +77,14 @@ DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,wsot2022.com
 # > OKX
 DOMAIN-SUFFIX,okx.com
-DOMAIN,okx.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,okex.org
+DOMAIN-SUFFIX,okx.ac
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,okx-doh.com
+DOMAIN-SUFFIX,okx-httpdns.com
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,xlayer.tech
+DOMAIN,d1w1p0smpsoh5j.cloudfront.net
 DOMAIN-KEYWORD,okx-dns
