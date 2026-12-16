@@ -81,6 +81,7 @@ DOMAIN-SUFFIX,bybitx.global
 DOMAIN,api.bytick.com
 DOMAIN,s1.bycsi.com
 DOMAIN,t1.bycsi.com
+DOMAIN,fh-static.bycsi.com
 # > OKX
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okex.com
@@ -115,3 +116,9 @@ DOMAIN,gimg2.staticimgs.com
 DOMAIN,gimg.staticimgs.com
 DOMAIN,gavatar.staticimgs.com
 DOMAIN,static.panpno.com
+DOMAIN,app.bxjddjt.com
+DOMAIN,api.ldd678.com
+DOMAIN,apipro.ldd678.com
+DOMAIN,api-normal-v3.ldd678.com
+DOMAIN,app-spot-ws.bxjddjt.com
+DOMAIN,app-fx-ws.bxjddjt.com
