@@ -55,6 +55,15 @@ DOMAIN-SUFFIX,bitget.fund
 DOMAIN-SUFFIX,bitget.expert
 DOMAIN-SUFFIX,bitget.tips
 DOMAIN-SUFFIX,bwb.online
+DOMAIN,appapi.gdrichem.com
+DOMAIN,stream.gdrichem.com
+DOMAIN,appapi.gm816.com
+DOMAIN,stream-sd.gm816.com
+DOMAIN,appapi.abcdstable.com
+DOMAIN,stream.abcdstable.com
+DOMAIN,www.abcdstable.com
+DOMAIN,appapi.riafbg.cn
+DOMAIN,img.gurenla.com
 # > Bybit
 DOMAIN-SUFFIX,byabcde.com
 DOMAIN-SUFFIX,byapps.net
