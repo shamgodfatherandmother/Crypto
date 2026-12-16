@@ -17,6 +17,9 @@ DOMAIN-SUFFIX,binancemerge.com
 DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,saasexch.co
 DOMAIN-SUFFIX,saasexch.cc
+DOMAIN-SUFFIX,bsappapi.cc
+DOMAIN-SUFFIX,saasexch.info
+DOMAIN-SUFFIX,saasexch.io
 # > Binance CloudFront
 DOMAIN,d3sknckuh1o9tg.cloudfront.net
 # > Binance AWS ELB
@@ -41,6 +44,16 @@ IP-CIDR,182.254.194.76/32,no-resolve
 # > Bitget
 DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitget.site
+DOMAIN-SUFFIX,krbitget.com
+DOMAIN-SUFFIX,bitgetapp.com
+DOMAIN-SUFFIX,bitgetapps.com
+DOMAIN-SUFFIX,bgstatic.com
+DOMAIN-SUFFIX,bitget.host
+DOMAIN-SUFFIX,bitget.ninja
+DOMAIN-SUFFIX,bitget.store
+DOMAIN-SUFFIX,bitget.fund
+DOMAIN-SUFFIX,bitget.expert
+DOMAIN-SUFFIX,bitget.tips
 # > Bybit
 DOMAIN-SUFFIX,byabcde.com
 DOMAIN-SUFFIX,byapps.net
